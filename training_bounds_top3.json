@@ -1,0 +1,17 @@
+{
+  "dip_deg": {
+    "min": 1.2,
+    "max": 90.0,
+    "median": 70.19999999999999
+  },
+  "dip_direction_deg": {
+    "min": 0.4,
+    "max": 359.9,
+    "median": 176.14999999999998
+  },
+  "spacing_mode_mm": {
+    "min": 7.9,
+    "max": 258.7,
+    "median": 40.3
+  }
+}
